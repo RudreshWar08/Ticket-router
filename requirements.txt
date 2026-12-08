@@ -1,0 +1,9 @@
+# Libraries this project needs. Install them all with:
+#   pip install -r requirements.txt
+scikit-learn>=1.4    # TF-IDF + Logistic Regression model
+pandas>=2.0          # reading the CSV in the training script
+joblib>=1.3          # saving and loading the trained model
+fastapi>=0.110       # the web API
+uvicorn>=0.29        # the server that runs the API
+pytest>=8.0          # running tests
+httpx2               # needed by FastAPI's TestClient

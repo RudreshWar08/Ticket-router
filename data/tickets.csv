@@ -1,0 +1,181 @@
+text,category
+I was charged twice this month for my subscription.,Billing
+Why is my invoice higher than last month?,Billing
+Please refund the duplicate payment on my credit card.,Billing
+"hi, got billed after i cancelled?? pls fix",Billing
+I need a copy of my invoice for March for my accountant.,Billing
+My card was declined but the money still left my account.,Billing
+Can I switch from monthly to annual billing to save money?,Billing
+The discount code I used was not applied to my bill.,Billing
+"Dear Support, I would like to request a full refund for my last order as I never used the service.",Billing
+how do i update my credit card details,Billing
+You charged me $49 instead of $29. What happened?,Billing
+I want to cancel my subscription and stop all future payments.,Billing
+Is there a fee for upgrading my plan in the middle of the month?,Billing
+Our company needs invoices sent to a different billing email.,Billing
+"refund pls, charged by mistake",Billing
+The sales tax on my receipt looks wrong for my state.,Billing
+I was promised a free trial but got charged on day one.,Billing
+Can you explain the extra charge labeled service fee on my statement?,Billing
+My payment failed and now my account says overdue. I paid already!,Billing
+Please add our VAT number to all future invoices.,Billing
+"Hello, I paid with PayPal but the order still shows unpaid.",Billing
+I need to change the billing address on my account.,Billing
+Why did the price of my plan go up without any notice?,Billing
+Requesting a partial refund since the service was unavailable for three days.,Billing
+"got two receipts for one purchse, was i double charged?",Billing
+How can I download all my past invoices at once?,Billing
+I'd like to downgrade to the basic plan to reduce my monthly cost.,Billing
+The pro-rated amount on my bill does not make sense to me.,Billing
+"Good morning, our finance team has not received the invoice for November. Could you resend it?",Billing
+My bank shows a pending charge from you that I don't recognise.,Billing
+Do you accept bank transfer as a payment method?,Billing
+I cancelled within 14 days so I should get my money back.,Billing
+The renewal charge hit my card even though auto-renew was off.,Billing
+can u send me a recipt for last payment,Billing
+Our purchase order number is missing from the invoice.,Billing
+I was overcharged for extra user seats we never added.,Billing
+When will my refund show up on my card statement?,Billing
+"Please stop charging my old card, I removed it from my profile.",Billing
+Is there a student discount on the monthly price?,Billing
+The invoice total does not match the price on your pricing page.,Billing
+I need to pay an outstanding balance but the payment page gives an error about my card being rejected.,Billing
+"Hi team, quick one: can we split the bill across two credit cards?",Billing
+"Charged in euros instead of dollars, please correct the currency.",Billing
+"My subscription payment is late, will my account get suspended?",Billing
+Kindly issue a credit note for the cancelled licenses.,Billing
+The app crashes every time I open the settings page.,Technical
+Your website is loading really slowly today.,Technical
+I get a 500 internal server error when I upload a file.,Technical
+the mobile app keeps freezing on my android phone,Technical
+Sync between my laptop and phone stopped working yesterday.,Technical
+"After the latest update, the export to PDF button does nothing.",Technical
+"Dear team, the dashboard charts are not displaying any data since this morning.",Technical
+API requests are timing out after 30 seconds.,Technical
+notifications not working on iphone anymore,Technical
+The search feature returns no results even for exact matches.,Technical
+"Images are not uploading, the progress bar gets stuck at 90%.",Technical
+I'm seeing a blank white screen after the app starts.,Technical
+The integration with Slack stopped sending messages.,Technical
+Data I entered yesterday has disappeared from my project.,Technical
+The webhook is firing twice for every event.,Technical
+"app wont load, just spinning circle forever",Technical
+The CSV import fails with an encoding error.,Technical
+Videos play without any sound in the Chrome browser.,Technical
+Is there a known outage? Nothing is loading for our whole team.,Technical
+The desktop app uses 100% of my CPU when it is idle.,Technical
+Buttons on the page overlap each other on my small screen.,Technical
+Getting a error message saying something went wrong when saving.,Technical
+My files are not syncing to the cloud backup.,Technical
+The calendar shows events at the wrong time zone.,Technical
+"Hello, the report generation has been stuck in processing for two hours. Can someone look into it?",Technical
+Dark mode makes all the text invisible in the editor.,Technical
+The REST API returns a 404 for an endpoint listed in your docs.,Technical
+Email notifications are arriving hours late.,Technical
+the app crashed and i lost my unsaved work,Technical
+Pages load but the styling is completely broken.,Technical
+Drag and drop does not work in Firefox.,Technical
+The Excel export has corrupted characters in it.,Technical
+Our automated jobs failed overnight with a database timeout error.,Technical
+The video call drops after about five minutes every time.,Technical
+Keyboard shortcuts stopped working after the update.,Technical
+The app is showing old data and won't refresh.,Technical
+I found a bug: deleting one item deletes two items.,Technical
+Printing from the app gives an empty page.,Technical
+The chart tooltips show the wrong numbers.,Technical
+Uploads larger than 10MB fail with a network error.,Technical
+"The bluetooth connection with your device drops randomly, and the firmware update also fails halfway through.",Technical
+"Hey, the plugin isn't compatible with the newest version of our software.",Technical
+"Autosave is not working, the draft disapears after closing.",Technical
+Can you check why the page throws a JavaScript error in the console?,Technical
+The map feature shows a grey box instead of the map.,Technical
+I can't log in to my account.,Access
+I forgot my password and the reset email never arrived.,Access
+My account is locked after too many login attempts.,Access
+how do i reset my password,Access
+The two-factor authentication code is not being accepted.,Access
+I lost my phone and can't get my 2FA codes anymore.,Access
+Please give my new colleague access to our team workspace.,Access
+I am getting an access denied message on the admin page.,Access
+"cant sign in, says invalid credentials but password is right",Access
+I need to change the email address I use to log in.,Access
+My account was suspended and I don't know why.,Access
+"Dear Support, I no longer have access to the email linked to my account. How can I recover it?",Access
+The password reset link says it has expired.,Access
+Remove a former employee's access to our account immediately.,Access
+I think someone else logged into my account.,Access
+The single sign-on with Google is not letting me in.,Access
+I need admin permissions to manage our billing settings page but my role is viewer.,Access
+"Can't verify my email, the verification link is broken.",Access
+Locked out after changing my phone number.,Access
+please unlock my account asap,Access
+How do I add a second admin to our organization?,Access
+My username is not recognized on the login screen.,Access
+I was logged out and now it asks for a code I never set up.,Access
+The invite link my manager sent me does not work.,Access
+"Hi, I need read-only access to the shared project folder.",Access
+Our SSO via Okta stopped working for all users this morning.,Access
+I want to turn on two factor authentication for my account.,Access
+login page keeps redirecting me back to the login page,Access
+I can't access the files my teammate shared with me.,Access
+"My account was deactivated by mistake, please restore it.",Access
+How can I change my role from member to owner?,Access
+Getting permission denied when I try to edit the project.,Access
+Security question answers are not working for account recovery.,Access
+I need to transfer account ownership to my business partner.,Access
+Session expires every few minutes and I have to log in again.,Access
+paswword reset not working pls help,Access
+Can you revoke all active sessions on my account? I think it was hacked.,Access
+The API key I generated says unauthorized.,Access
+"Hello, I recently joined the company and my login has not been created yet. Who should I contact to get an account?",Access
+My authentication app was reset and I can't get past the security step.,Access
+I'm stuck on the captcha and can't log in.,Access
+Can I log in with my phone number instead of email?,Access
+Please reset the password for our shared support account.,Access
+The system says my account does not exist but I signed up last week.,Access
+Guest users can't open the link we shared with them.,Access
+Do you have any job openings in your marketing team?,Other
+"I just wanted to say your support team was amazing, thank you!",Other
+What are your office hours during the holidays?,Other
+Can you add a feature to export reports as images?,Other
+Is your company hiring interns this summer?,Other
+Where is your headquarters located?,Other
+I would like to suggest adding more color themes.,Other
+Do you offer a partnership program for agencies?,Other
+How do I contact your press team for an interview?,Other
+"great product, keep up the good work",Other
+Is there a user conference this year?,Other
+Could you add support for keyboard-only navigation in a future version?,Other
+Do you have a recycling program for old devices?,Other
+I'd like to unsubscribe from your marketing newsletter.,Other
+What is your company's policy on data privacy?,Other
+Can I visit your office for a product demo?,Other
+Feedback: the onboarding tutorial was really helpful.,Other
+Do you donate to any charities?,Other
+"Hello, I'm a student writing a research paper about your industry. Could I ask a few questions?",Other
+"hi just curious, what does your company name mean?",Other
+Is there a community forum where users share tips?,Other
+I'd love to see a weekly summary email feature.,Other
+Are you planning to open an office in Europe?,Other
+Please send me your brochure.,Other
+What is the best way to give product feedback?,Other
+Do you sponsor local events or meetups?,Other
+Who is the CEO of your company?,Other
+I want to write a review of your service on my blog.,Other
+Can you recommend any training courses for beginners?,Other
+"Your latest blog post was very informative, thanks.",Other
+Do you sell gift cards?,Other
+I have a general question about your roadmap for next year.,Other
+Is there a referral program for recommending friends?,Other
+Can I get some stickers or swag?,Other
+what time zone is your team in,Other
+Where can I find your terms of service document?,Other
+Do you have a mobile app for tablets planned?,Other
+I would like to speak to someone about becoming a reseller.,Other
+"Not a problem, just wanted to share an idea for a dashboard widget.",Other
+Hello! Our school would like to invite your team to a career day next month. Is anyone available?,Other
+Is your product environmentally friendly?,Other
+Can you tell me more about your company history?,Other
+Do you have a podcast or YouTube channel?,Other
+I'd like to request a feature for shared templates.,Other
+thanks for the quick help yesterday!,Other

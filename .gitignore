@@ -1,0 +1,10 @@
+# Python's compiled files and caches
+__pycache__/
+.pytest_cache/
+
+# Virtual environment (each person creates their own)
+venv/
+
+# Generated files: rebuild them with "python src/train.py" and by running the API
+model/model.joblib
+tickets.db
